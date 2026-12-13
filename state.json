@@ -1,5 +1,5 @@
 {
-  "phase": "published",
+  "phase": "ready",
   "plan": {
     "grid_start": "2025-12-14",
     "grid_end": "2026-12-13",
@@ -2039,6 +2039,12 @@
   "head": "34b00ad400032505b5b57178c2d6323ac614aae8",
   "schema": 1,
   "repository": "raztor/contribution-canvas",
-  "updated_at": "2026-12-13T21:30:53.349224+00:00",
-  "repository_id": 1495515985
+  "updated_at": "2026-12-13T21:32:10.155906+00:00",
+  "repository_id": 1495515985,
+  "metrics": {
+    "edge_success": 1.0,
+    "edges": 193,
+    "minimum_ink_level": 4,
+    "sufficient": true
+  }
 }
